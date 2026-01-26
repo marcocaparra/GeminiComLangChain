@@ -2,55 +2,30 @@
 
 ![](https://img.shields.io/github/license/alura-cursos/android-com-kotlin-personalizando-ui)
 
-# Titulo do projeto
+# Python + Gemini: Inteligência Artificial Multimodal com LangChain 🤖🐍
 
-4241 - Python e Gemini: Orquestrando LLMs com LangChain
+Este repositório contém o projeto prático desenvolvido durante o curso de **Python e Gemini com LangChain** na **Alura**. O foco do projeto é a criação de aplicações inteligentes que utilizam Modelos de Linguagem de Grande Escala (LLMs) para processar textos e analisar imagens.
 
-## 🔨 Funcionalidades do projeto
+---
 
-Neste projeto, utilizaremos LangChain como framework principal para orquestrar uma solução integrada de análise e organização de imagens enriquecidas com anotações inteligentes. O LangChain será empregado devido à sua capacidade de conectar e gerenciar fluxos complexos que combinam IA multimodal e modelos de linguagem, permitindo um desenvolvimento mais modular e escalável.
+## 🛠️ Tecnologias e Frameworks Principais
 
-![](img/amostra.gif)
+* **Python 3.12+**: Linguagem base do projeto.
+* **LangChain**: Framework utilizado para orquestrar as chamadas aos modelos, gerenciar prompts e criar correntes (chains) de execução.
+* **Google Gemini API (Modelos Flash e Pro)**: Engine de IA Generativa para processamento de texto e visão computacional.
+* **Maritalk**: Integração com modelos de linguagem focados em português.
 
-## ✔️ Técnicas e tecnologias utilizadas
+---
 
-As técnicas e tecnologias utilizadas pra isso são:
+## 📂 Estrutura de Arquivos
 
-- Programação em Python
-- Uso da API Gemini
-- Uso do Framework LangChain
-- Cadeias Simples
-- Agente Orquestrador
-- Agente como Ferramentas
+Com base na arquitetura modular aplicada:
 
-
-## 🛠️ Abrir e rodar o projeto
-
-Após baixar o projeto, você pode abrir com Visual Studio Code. Em seguida, é necessário que você prepare seu ambiente. Para isso:
-
-### venv no Windows:
-
-```bash
-python -m venv venv-gemini-3
-venv-gemini-3\Scripts\activate
-```
-
-### venv no Mac/Linux:
-
-```bash
-python3 -m venv venv-gemini-3
-source venv-gemini-3/bin/activate
-```
-
-Em seguida, instale os pacotes utilizando:
-
-```bash
-pip install -r requirements.txt
-```
-
-## 🔑 Gerar API_KEY e associar ao .env
-
-```python
-GEMINI_API_KEY = "SUA_CHAVE_AQUI"
-MARITACA_API_KEY = "SUA_CHAVE_AQUI"
-```
+| Arquivo | Descrição |
+| :--- | :--- |
+| `main.py` | Ponto de entrada da aplicação. |
+| `orquestrador.py` | Coordena a execução entre os diferentes módulos e ferramentas. |
+| `lang_chain.py` | Define os templates de prompt e a lógica de encadeamento das LLMs. |
+| `ferramenta_analisadora_imagem.py` | Módulo especializado em extrair dados e descrever imagens. |
+| `my_models.py` | Centraliza as configurações de temperatura e versões dos modelos utilizados. |
+| `my_helper.py` | Funções utilitárias (como codificação de imagens em Base64). |
