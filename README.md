@@ -1,6 +1,6 @@
 # Gemini e LangChain — Aplicações de IA multimodal com Python
 
-Projeto de estudo de Marco Caparra desenvolvido durante o curso **Python e Gemini com LangChain**, da **Alura**. Os exemplos exploram duas formas de organizar chamadas a modelos de linguagem: uma sequência fixa para analisar gráficos e um agente que escolhe uma ferramenta conforme a pergunta.
+Estudei duas formas de organizar chamadas a modelos de linguagem no curso **Python e Gemini com LangChain**, da **Alura**. Implementei uma sequência fixa para analisar gráficos e um agente que escolhe uma ferramenta conforme a pergunta.
 
 <img width="991" alt="Demonstração original do projeto Python e Gemini com LangChain" src="https://github.com/user-attachments/assets/fb8cfae2-ba6f-4348-987e-04ab46d7bfd0">
 
